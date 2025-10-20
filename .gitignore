@@ -1,0 +1,13 @@
+# Archivos de compilación
+dist/
+out/
+
+# Dependencias
+node_modules/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración locales
+.env
